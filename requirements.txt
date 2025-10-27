@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+yfinance
+pycoingecko
+ta
+scikit-learn
+tensorflow
+plotly
+newsapi-python
